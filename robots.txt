@@ -1,0 +1,10 @@
+User-Agent: *
+Allow: /
+Disallow: /account/
+Disallow: /login/
+Disallow: /publish/
+Disallow: /listing?
+Disallow: /listing/?
+
+Host: https://dirotonline.com
+Sitemap: https://dirotonline.com/sitemap.xml
